@@ -1,0 +1,13 @@
+# Python bytecode caches -- regenerated automatically, never commit them.
+__pycache__/
+*.pyc
+
+# Test and tooling caches
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# NOTE: build-log/data/entries.json is deliberately TRACKED (not listed
+# here) -- the daily practice log is part of this repo's history.
